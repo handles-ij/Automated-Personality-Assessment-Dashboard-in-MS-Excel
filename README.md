@@ -37,8 +37,3 @@ This dashboard simplifies personality assessment by automating calculations and 
 ## Author
 Ifrah Jadoon
 Computer Science Student
-
-
-
-
-wher
